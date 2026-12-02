@@ -1,0 +1,4 @@
+Python Automation Basics
+ Setting up virtual environments
+ Working with environment variables and .env files
+ Building CLI tools with argparse

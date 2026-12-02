@@ -1,0 +1,53 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Generate Guide from chapter.txt",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/generate_guide.py",
+      "args": [
+        "--chapters",
+        "${workspaceFolder}/chapter.txt"
+      ],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Generate Guide from Active Markdown File",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/generate_guide.py",
+      "args": [
+        "${file}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Generate Guide from Topic Prompt",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/generate_guide.py",
+      "args": [
+        "--topic",
+        "${input:guideTopic}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ],
+  "inputs": [
+    {
+      "id": "guideTopic",
+      "type": "promptString",
+      "description": "Enter the topic for the AI-generated A4 HTML guide"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Create a complete practical guide about:
+
+{{TOPIC}}
+{{EXTRA_INSTRUCTIONS}}

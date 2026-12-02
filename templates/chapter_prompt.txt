@@ -1,0 +1,8 @@
+Create a complete, practical A4 study/implementation guide for the following chapter and its topics.
+
+Chapter: {{CHAPTER_NAME}}
+Topics to cover:
+{{TOPICS_LIST}}
+
+Cover every listed topic in logical order with clear headings, practical examples, tables where helpful, commands/code blocks, verification steps, and a concise summary/checklist.
+{{EXTRA_INSTRUCTIONS}}
