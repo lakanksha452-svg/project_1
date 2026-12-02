@@ -24,7 +24,7 @@ jobs:
       - name: Generate chapter guides
         env:
           FREELLMAPI_API_KEY: ${{ secrets.FREELLMAPI_API_KEY }}
-          FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL }}
+          FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL || secrets.FREELLMAPI_MODEL }}
         run: python generate_guide.py --chapters chapter.txt --output output
 
       - name: Upload generated HTML
